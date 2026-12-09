@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fu Zhiyuan | Portfolio</title>
+  <meta name="description" content="Fu Zhiyuan portfolio: artist relations, live music and digital media.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+
+  <header>
+    <!-- navbar: links turn into a drawer menu on phones -->
+    <nav class="navbar md:navbar-expand" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Fu Zhiyuan</a>
+
+        <!-- this is the drawer menu -->
+        <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerTitle">
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="navDrawerTitle">Menu</h2>
+            <button type="button" class="btn-subtle theme-secondary" data-bs-dismiss="drawer" aria-label="Close menu">Close</button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="detail.html">Details</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+
+        <!-- dark mode button + saved counter + hamburger button -->
+        <div class="d-flex align-items-center gap-2 ms-auto">
+          <span role="status" aria-live="polite">Saved: <span class="badge theme-primary" id="savedCount">0</span></span>
+          <button type="button" id="themeBtn" class="btn-subtle theme-secondary" aria-pressed="false">Dark mode</button>
+          <button type="button" class="navbar-toggler" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Open menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- intro text -->
+    <section class="container hero-intro" aria-labelledby="pageTitle">
+      <p class="hero-eyebrow">Portfolio &middot; Toronto, Canada</p>
+      <h1 id="pageTitle">Fu Zhiyuan</h1>
+      <p>Artist relations, live music and digital media. I bring together hands-on live event support, digital content production and creative technology.</p>
+    </section>
+
+    <!-- carousel (the buttons and dots are handled by Bootstrap) -->
+    <section class="container mb-5" aria-label="Featured highlights">
+      <div id="heroCarousel" class="carousel carousel-overlay" aria-roledescription="carousel" aria-label="Featured highlights">
+                <div class="carousel-inner">
+          <div class="carousel-item active position-relative">
+            <img class="d-block w-100 hero-img" src="images/sparkle-reception.jpg" alt="Festival crowd holding yellow signs in front of a large stage with tall light towers">
+            <p class="hero-caption">On-site artist reception</p>
+          </div>
+          <div class="carousel-item position-relative">
+            <img class="d-block w-100 hero-img" src="images/sparkle-hotel.jpg" alt="Group photo of people in matching light purple shirts in front of a colorful backdrop">
+            <p class="hero-caption">Artist hotel reception</p>
+          </div>
+          <div class="carousel-item position-relative">
+            <img class="d-block w-100 hero-img" src="images/sparkle-touring.jpg" alt="People in white shirts raising their arms in front of a festival stage with a red banner">
+            <p class="hero-caption">Touring-team liaison</p>
+          </div>
+        </div>
+
+        <div class="carousel-overlay-controls">
+          <button type="button" class="btn-solid theme-secondary" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous slide</span>
+          </button>
+          <button type="button" class="btn-solid theme-secondary" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next slide</span>
+          </button>
+        </div>
+
+        <div class="carousel-indicators">
+          <button type="button" class="active" data-bs-target="#heroCarousel" data-bs-slide-to="0" aria-current="true" aria-label="Go to slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Go to slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-5" aria-labelledby="workHeading">
+      <h2 id="workHeading" class="mb-4">Experience and projects</h2>
+      <div class="row g-4" id="itemList"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; <span id="year">2026</span> Fu Zhiyuan &middot; Portfolio</p>
+      <ul class="list-unstyled footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#main">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
