@@ -18,7 +18,8 @@ Image credits
 - portfolio-design, portfolio-redesign, lab: my own screenshots of my earlier work
 
 AI tools statement
-I used an AI assistant (Claude) while working on this project.
+I used an AI assistant while working on this project.
 - It helped me draft the JavaScript files and the wording of the item descriptions in js/data.js. The facts in the descriptions come from my own experience and my own earlier work.
 - It helped me translate some of my code comments into English.
 - Some parts of the code were unfamiliar to me, so I asked the AI to explain them step by step. I tested the site often in the browser, asked the AI about bugs and why a fix was needed, and now I can explain how each part works.
+- Finally, I let AI check my work and fix problems.
